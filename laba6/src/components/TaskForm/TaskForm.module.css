@@ -1,0 +1,59 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+
+.input,
+.select {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 12px;
+  min-height: 44px;
+  background: #fff;
+}
+
+.labelGroup {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.labelGroup > * {
+  flex: 1;
+  min-width: 140px;
+}
+
+.button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  min-height: 44px;
+  font-weight: 600;
+}
+
+.button:hover {
+  background: #1d4ed8;
+}
+
+@media (min-width: 640px) {
+  .form {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .input {
+    flex: 1;
+  }
+
+  .labelGroup {
+    flex: 0 1 380px;
+  }
+}

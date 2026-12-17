@@ -1,0 +1,59 @@
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 640px;
+}
+
+.title {
+  margin: 0 0 12px;
+  font-size: 1.25rem;
+}
+
+.meta {
+  margin: 6px 0;
+  color: #475569;
+}
+
+.done {
+  color: #16a34a;
+}
+
+.active {
+  color: #d97706;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.toggle {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  min-height: 44px;
+}
+
+.toggle:hover {
+  background: #1d4ed8;
+}
+
+.back {
+  color: #334155;
+  text-decoration: none;
+  padding: 10px 8px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.back:hover {
+  text-decoration: underline;
+}

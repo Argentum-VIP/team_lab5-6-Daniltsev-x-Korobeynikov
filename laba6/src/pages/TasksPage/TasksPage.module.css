@@ -1,0 +1,17 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.status {
+  color: #64748b;
+  padding: 24px 0;
+}
+
+.error {
+  color: #b91c1c;
+}

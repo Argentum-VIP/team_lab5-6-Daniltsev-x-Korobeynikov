@@ -1,0 +1,29 @@
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.section {
+  margin-bottom: 28px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  margin: 0 0 12px;
+}
+
+.track {
+  background: #e2e8f0;
+  border-radius: 8px;
+  height: 28px;
+  overflow: hidden;
+}
+
+.fill {
+  background: #22c55e;
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.3s;
+}

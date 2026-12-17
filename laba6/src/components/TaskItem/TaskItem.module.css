@@ -1,0 +1,88 @@
+.item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.done .title {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 240px;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.check input {
+  width: 20px;
+  height: 20px;
+  accent-color: #2563eb;
+}
+
+.title {
+  word-break: break-word;
+}
+
+.labelSelect,
+.customInput {
+  background: #e0e7ff;
+  color: #3730a3;
+  border: 1px solid #c7d2fe;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  padding: 6px 10px;
+  min-height: 36px;
+  max-width: 160px;
+}
+
+.customInput {
+  background: #fff;
+  border-radius: 8px;
+  padding: 8px 10px;
+  min-height: 44px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.detail {
+  color: #2563eb;
+  font-size: 0.9rem;
+  text-decoration: none;
+  padding: 8px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.detail:hover {
+  text-decoration: underline;
+}
+
+.delete {
+  background: #fee2e2;
+  border: none;
+  color: #b91c1c;
+  border-radius: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1rem;
+}
+
+.delete:hover {
+  background: #fecaca;
+}
